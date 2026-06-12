@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Museo de Nuestra Historia ❤️</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffe4ec,#fff5f8);
+    overflow-x:hidden;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    font-size:4rem;
+    color:#d63384;
+    font-weight:bold;
+}
+
+.subtitulo{
+    font-size:1.3rem;
+    color:#6c757d;
+    max-width:700px;
+}
+
+.contador{
+    margin-top:30px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    max-width:800px;
+}
+
+#tiempo{
+    font-size:1.5rem;
+    font-weight:bold;
+    color:#d63384;
+}
+
+.btn-museo{
+    margin-top:30px;
+    padding:15px 40px;
+    border-radius:30px;
+}
+
+.corazon{
+    position:fixed;
+    color:pink;
+    animation:flotar 8s linear infinite;
+    opacity:.3;
+}
+
+@keyframes flotar{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100px);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="corazones"></div>
+
+<div class="hero">
+
+    <h1>❤️ Nuestro Museo ❤️</h1>
+
+    <p class="subtitulo">
+        Un lugar donde cada fotografía cuenta una historia,
+        cada recuerdo tiene un significado y cada momento
+        contigo se convierte en un tesoro.
+    </p>
+
+    <div class="contador">
+
+        <h3>Tiempo que llevamos juntos</h3>
+
+        <div id="tiempo"></div>
+
+    </div>
+
+    <a href="mes1.html" class="btn btn-danger btn-lg btn-museo">
+        Entrar al Museo 💕
+    </a>
+
+</div>
+
+<script src="js/index.js"></script>
+
+</body>
+</html>

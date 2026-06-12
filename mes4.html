@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>✨ Mes 4 - Nuestra Historia</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+
+
+.navbar{
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.hero{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    color:#f8fafc;
+    font-weight:bold;
+}
+
+.hero p{
+    color:#cbd5e1;
+    font-size:1.2rem;
+}
+
+.estrellas{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.carta{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+    margin-bottom:40px;
+}
+
+.card-foto{
+    border:none;
+    overflow:hidden;
+    border-radius:20px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    color:white;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.card-foto img{
+    height:320px;
+    object-fit:cover;
+}
+
+.polaroid{
+    padding:10px;
+    transform:rotate(-2deg);
+}
+
+.polaroid2{
+    padding:10px;
+    transform:rotate(2deg);
+}
+
+.audio-box{
+    text-align:center;
+    margin:30px 0;
+}
+
+.audio-box audio{
+    width:100%;
+    max-width:500px;
+}
+
+.frase{
+    text-align:center;
+    margin-bottom:30px;
+    color:#facc15;
+    font-size:1.2rem;
+    font-style:italic;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#cbd5e1;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(
+        to bottom,
+        #0b0b2b,
+        #1b2735 70%,
+        #090a0f
+    );
+    color:white;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+}
+
+.stars {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  background: white;
+  box-shadow: 2vw 5vh 2px white, 10vw 8vh 2px white, 15vw 15vh 1px white,
+    22vw 22vh 1px white, 28vw 12vh 2px white, 32vw 32vh 1px white,
+    38vw 18vh 2px white, 42vw 35vh 1px white, 48vw 25vh 2px white,
+    53vw 42vh 1px white, 58vw 15vh 2px white, 63vw 38vh 1px white,
+    68vw 28vh 2px white, 73vw 45vh 1px white, 78vw 32vh 2px white,
+    83vw 48vh 1px white, 88vw 20vh 2px white, 93vw 52vh 1px white,
+    98vw 35vh 2px white, 5vw 60vh 1px white, 12vw 65vh 2px white,
+    18vw 72vh 1px white, 25vw 78vh 2px white, 30vw 85vh 1px white,
+    35vw 68vh 2px white, 40vw 82vh 1px white, 45vw 92vh 2px white,
+    50vw 75vh 1px white, 55vw 88vh 2px white, 60vw 95vh 1px white,
+    65vw 72vh 2px white, 70vw 85vh 1px white, 75vw 78vh 2px white,
+    80vw 92vh 1px white, 85vw 82vh 2px white, 90vw 88vh 1px white,
+    95vw 75vh 2px white;
+  animation: twinkle 8s infinite linear;
+}
+
+.shooting-star {
+  position: absolute;
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(90deg, white, transparent);
+  animation: shoot 3s infinite ease-in;
+}
+
+.shooting-star:nth-child(1) {
+  top: 20%;
+  left: -100px;
+  animation-delay: 0s;
+}
+
+.shooting-star:nth-child(2) {
+  top: 35%;
+  left: -100px;
+  animation-delay: 1s;
+}
+
+.shooting-star:nth-child(3) {
+  top: 50%;
+  left: -100px;
+  animation-delay: 2s;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+@keyframes shoot {
+  0% {
+    transform: translateX(0) translateY(0) rotate(25deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(120vw) translateY(50vh) rotate(25deg);
+    opacity: 0;
+  }
+}
+
+/* Additional twinkling stars with different animation timing */
+.stars::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  background: white;
+  box-shadow: 8vw 12vh 2px white, 16vw 18vh 1px white, 24vw 25vh 2px white,
+    33vw 15vh 1px white, 41vw 28vh 2px white, 49vw 35vh 1px white,
+    57vw 22vh 2px white, 65vw 42vh 1px white, 73vw 28vh 2px white,
+    81vw 48vh 1px white, 89vw 32vh 2px white, 97vw 45vh 1px white,
+    3vw 68vh 2px white, 11vw 75vh 1px white, 19vw 82vh 2px white,
+    27vw 88vh 1px white, 35vw 72vh 2px white, 43vw 85vh 1px white,
+    51vw 92vh 2px white, 59vw 78vh 1px white;
+  animation: twinkle 6s infinite linear reverse;
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand">
+❤️ Nuestra Historia
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="mes1.html">Mes 1</a></li>
+<li class="nav-item"><a class="nav-link" href="mes2.html">Mes 2</a></li>
+<li class="nav-item"><a class="nav-link" href="mes3.html">Mes 3</a></li>
+<li class="nav-item"><a class="nav-link active" href="mes4.html">Mes 4</a></li>
+<li class="nav-item"><a class="nav-link" href="mes5.html">Mes 5</a></li>
+<li class="nav-item"><a class="nav-link" href="mes6.html">Mes 6</a></li>
+<li class="nav-item"><a class="nav-link" href="mes7.html">Mes 7</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+<div class="stars"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+
+<div class="hero">
+
+<div class="estrellas">
+✨ ⭐ 🌙 ⭐ ✨
+</div>
+
+<h1>Mes 4</h1>
+
+<p>
+Nuestro amor seguía creciendo bajo el mismo cielo.
+</p>
+
+</div>
+
+<div class="container">
+
+<div class="frase">
+
+"Si pudiera elegir una estrella para cada momento contigo, iluminaríamos todo el universo."
+
+</div>
+
+<div class="carta">
+
+<h2>💌 Carta para Yeye</h2>
+
+<p>
+Yeye, este cuarto mes fue uno de esos momentos en los que comencé a imaginar muchas cosas contigo.
+Ya no eras solamente alguien importante para mí, te habías convertido en parte de mis días, de mis pensamientos y de mis planes.
+</p>
+
+<p>
+Me gustaba compartir tiempo contigo, escuchar tus historias y crear nuevos recuerdos juntos.
+Cada momento que vivíamos se convertía en algo especial que quería guardar para siempre.
+</p>
+
+<p>
+Si este museo existe, es porque cada recuerdo contigo merece tener un lugar propio.
+</p>
+
+</div>
+
+<div class="audio-box">
+
+<h4>🎵 Nuestra Canción</h4>
+
+<audio controls>
+<source src="audio/nuestra_cancion.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card card-foto polaroid h-100">
+
+<img src="img/mes4f1.jpg" class="card-img-top foto">
+
+<div class="card-body">
+
+<h5>✨ Una noche especial</h5>
+
+<p>📅 07 Febrero 2026</p>
+
+<p>📍 Tecamac</p>
+
+<hr>
+
+<p>
+nuestra primera competencia de comida</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card card-foto h-100">
+
+<img src="img/mes4f2.jpg" class="card-img-top foto">
+
+<div class="card-body">
+
+<h5>🌙 Un recuerdo hermoso</h5>
+
+<p>📅 16 Febrero 2026</p>
+
+<p>📍 Iguala/Guerreo</p>
+
+<hr>
+
+<p>
+nuestro primer viaje juntos</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card card-foto polaroid2 h-100">
+
+<img src="img/mes4f3.jpg" class="card-img-top foto">
+
+<div class="card-body">
+
+<h5>⭐ Otro momento inolvidable</h5>
+
+<p>📅 18 Febrero 2026</p>
+
+<p>📍 Iguala/Guerrero</p>
+
+<hr>
+
+<p>
+donde nuestro amor se fue haciendo más fuerte</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+✨ Gracias por ser la estrella más bonita de mi universo, Yeye ✨
+
+</footer>
+
+<!-- MODAL -->
+
+<div class="modal fade" id="fotoModal">
+
+<div class="modal-dialog modal-lg modal-dialog-centered">
+
+<div class="modal-content">
+
+<div class="modal-body p-0">
+
+<img id="fotoGrande" class="img-fluid w-100">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/mes1.js"></script>
+
+</body>
+
+</html>

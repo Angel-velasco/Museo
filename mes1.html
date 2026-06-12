@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Mes 1 ❤️</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #fff5f8, #ffe4ec);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            color: #d63384;
+            font-size: 3rem;
+        }
+
+        .card-foto {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: .4s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+        }
+
+        .card-foto:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-foto img {
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .carta {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+        }
+
+        .navbar {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand">
+                ❤️ Nuestra Historia
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link active" href="mes1.html">Mes 1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mes2.html">Mes 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mes3.html">Mes 3</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mes4.html">Mes 4</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mes5.html">Mes 5</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mes6.html">Mes 6</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mes7.html">Mes 7</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="hero">
+
+        <h1>Mes 1 💖</h1>
+
+        <p>
+            Aquí comenzó la historia más bonita de mi vida.
+        </p>
+
+    </div>
+
+    <div class="container mb-5">
+
+        <div class="carta">
+
+            <h2>🌹 Carta para ti</h2>
+
+            <p>
+                Si estás viendo este museo es porque cada momento
+                que he vivido contigo merece ser recordado.
+                Cada fotografía guarda una emoción, una sonrisa,
+                un abrazo y un recuerdo que quiero conservar para siempre.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card card-foto h-100">
+
+                    <img src="img/mes1f1.jpg" class="card-img-top foto">
+
+                    <div class="card-body">
+
+                        <h4>💖 Nuestro inicio</h4>
+
+                        <p>📅 01 Noviembre 2025</p>
+
+                        <p>📍 Plaza las Americas</p>
+
+                        <hr>
+
+                        <p>
+                            Fue el dia mas nervioso de mi vida.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card card-foto h-100">
+
+                    <img src="img/mes1f2.jpg" class="card-img-top foto">
+
+                    <div class="card-body">
+
+                        <h4>🌹 Recuerdo Especial</h4>
+
+                        <p>📅 08 Noviembre 2025</p>
+
+                        <p>📍 En la iglesia</p>
+
+                        <hr>
+
+                        <p>
+                            Ese dia, nuestro primer evento juntos
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card card-foto h-100">
+
+                    <img src="img/mes1f3.jpg" class="card-img-top foto">
+
+                    <div class="card-body">
+
+                        <h4>💕 Juntos</h4>
+
+                        <p>📅 24 Noviembre 2025</p>
+
+                        <p>📍 Colonia el Salado</p>
+
+                        <hr>
+
+                        <p>
+                            El primer cumpleaños especial en mi vida, donde fumos nosotros
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="fotoModal">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-body p-0">
+
+                    <img id="fotoGrande" class="img-fluid w-100">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/mes1.js"></script>
+
+</body>
+
+</html>
